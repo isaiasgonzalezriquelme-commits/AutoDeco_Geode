@@ -1,0 +1,19 @@
+
+{
+    "geode": "5.0.0",
+    "version": "v1.0.0",
+    "id": "isaias.autodeco",
+    "name": "AutoDeco",
+    "developer": "Isaias",
+    "description": "Automatic Dark Purple decoration generator for Geometry Dash levels.",
+    "tags": [
+        "editor",
+        "enhancement"
+    ],
+    "dependencies": {
+        "geode.node-ids": {
+            "version": ">=1.0.0",
+            "importance": "required"
+        }
+    }
+}
